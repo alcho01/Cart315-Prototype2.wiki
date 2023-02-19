@@ -1,0 +1,2 @@
+# Hypothesis Question
+For the second prototype I am experimenting even more with camera movement and how it can be utilized as part of gameplay rather than something that is not often manipulated with. The hypothesis I have is if I can make the player feel as if they are experiencing the feelings the in-game character is feeling. Can I make the player feel like they are rolling around in a ball by providing sway to the camera. Basically does the player feel somewhat immersed into the environment solely through mechanics. 
