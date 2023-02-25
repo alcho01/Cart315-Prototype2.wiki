@@ -12,7 +12,9 @@ For the second prototype I am experimenting even more with camera movement and h
 
 Most of the play-testers understood the mechanics of the game from the start. Some players felt what I wanted them to feel, which was the sense of immersive gameplay. Other players, did not notice the camera movement as much as I wanted to because they were highly focused on the placement of the ball. Therefore, my hypothesis was a bit hit-or-miss.
 
+All my playtesters did not manage to figure out an essential movement mechanic which was being able to slow the character down in the air. Therefore, they would often overshoot the "orb" and I would only be able to tell them when there was 2 minutes left of the playtest.
 
+I only had functionality for the "left joystick." However, I noticed people kept moving the "right joystick" and holding down on the triggers when they tried slowing down. That gave me a potential idea to implement more button functionality for the controller if I choose to move forward with this game.
 
 If I chose this as my final game, I would enhance the visuals by including more assets, and adding textures to the platforms. I also got a suggestion to add a timer that counts how long it takes to complete a level, and potentially include a leaderboard that tracks the times. I would then add more levels, but more tutorial based levels. By doing this, it would introduce more advanced movements and the player would overcome certain techniques. 
 
